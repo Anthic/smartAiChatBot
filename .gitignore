@@ -11,5 +11,4 @@ wheels/
 qdrant_data/
 
 .pytest_cache/
-config.bat
 node_modules
